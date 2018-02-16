@@ -1,7 +1,7 @@
 # [Home](https://github.com/jamesdu031/echec/wiki)
 - [FAQ](https://github.com/jamesdu031/echec/wiki/FAQ)
-## [Fonctionnement](https://github.com/jamesdu031/echec/wiki/Fonctionnement-Echec.py) ##
-- [Echec.py](https://github.com/jamesdu031/echec/wiki/Fonctionnement-Echec.py)
+## Fonctionnement ##
+- **[Echec.py](https://github.com/jamesdu031/echec/wiki/Fonctionnement-Echec.py)**
    - [Importation](https://github.com/jamesdu031/echec/wiki/Fonctionnement-Echec.py#importation)
    - [Affichage du damier](https://github.com/jamesdu031/echec/wiki/Fonctionnement-Echec.py#affichage-du-damier)
    - [Initialisation Pygame](https://github.com/jamesdu031/echec/wiki/Fonctionnement-Echec.py#initialisation-pygame)
